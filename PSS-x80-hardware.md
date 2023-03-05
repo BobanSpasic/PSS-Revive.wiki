@@ -16,7 +16,7 @@ The tests E1 through E3 will be performed:
 - E3 - RAM (IC6 - SRAM) check
 
 At the end, the model and version will be displayed, something like "480 04" which means PSS-480, revision 04.
-If a test passed, the next test will be executed. If any of the tests fail, the message "NG" (No good) for the particular test will be displayed.
+If a test passes, the next test will be executed. If any of the tests fail, the message "NG" (No good) for the particular test will be displayed.
 
 After the test are finished, you can check all the keys and switches for functionality - every key and switch will produce a tone.  
 To go out of the Test mode, you need to turn your keyboard off and on again.
