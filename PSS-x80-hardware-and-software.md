@@ -1,4 +1,4 @@
-## OPU 2-OP FM engine ## 
+## OPU 2-op FM engine ## 
 The sound engine of the PSS-x80 keyboards consists from two ICs: OPU (YM3420BF - 2-OP FM engine) and RYP7 (YM3419AD or YM3419BF - drum samples engine).  
 Apart from PSS-x80, the OPU is also used in Yamaha DSR-500, Yamaha PSR-36 etc.
 
@@ -11,7 +11,7 @@ PSS-480, PSS-580 and PSS-680 share the same voice and style lists.
 PSS-780 has the same voices, but with different order. The styles of the PSS-780 are different from the other 3 models.
 The lists are available as PDF in the doc directory.
 
-## Hardware test mode: ## 
+## Hardware test mode ## 
 Hold down the B5 and C6 keys at turning the power switch on.
 The tests E1 through E3 will be performed:
 - E1 - ROM check
