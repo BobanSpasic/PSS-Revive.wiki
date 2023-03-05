@@ -14,6 +14,7 @@ The tests E1 through E3 will be performed:
 - E1 - ROM check
 - E2 - Internal RAM check
 - E3 - RAM (IC6 - SRAM) check
+
 At the end, the model and version will be displayed, something like "480 04" which means PSS-480, revision 04.
 If a test passed, the next test will be executed. If any of the tests fail, the message "NG" (No good) for the particular test will be displayed.
 
