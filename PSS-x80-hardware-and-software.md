@@ -10,7 +10,7 @@ PSS-680 and PSS-780 are 61-keys keyboards with a Pitch bend wheel and with drum 
 
 PSS-480, PSS-580 and PSS-680 share the same voice and style lists.  
 PSS-780 has the same voices, but with different order. The styles of the PSS-780 are different from the other 3 models.
-The lists are available as PDF in the doc directory.
+The lists are available as a [PDF](https://github.com/BobanSpasic/PSS-Revive/blob/main/doc/PSS_voice_style_lists.pdf) in the [doc](https://github.com/BobanSpasic/PSS-Revive/tree/main/doc) directory. 
 
 ## Hardware test mode ## 
 Hold down the B5 and C6 keys at turning the power switch on.
