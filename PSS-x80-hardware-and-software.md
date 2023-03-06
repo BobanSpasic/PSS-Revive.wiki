@@ -1,6 +1,7 @@
 ## OPU 2-op FM engine ## 
 The sound engine of the PSS-x80 keyboards consists of two ICs: OPU (YM3420BF - 2-OP FM engine) and RYP7 (YM3419AD or YM3419BF - drum samples engine).  
-Apart from PSS-x80, the OPU is also used in Yamaha DSR-500, Yamaha PSR-36 etc.
+Apart from PSS-x80, the OPU is also used in Yamaha DSR-500, Yamaha PSR-36 and Yamaha PSR-16, where the PSR-16 uses the YM3420AD version.  
+More info on Yamaha chips: http://dtech.lv/techarticles_yamaha_chips.html  
 
 PSS-480 and PSS-580 are 49-keys keyboards without a Pitch bend wheel and without drum pads. No MIDI Thru port.  
 PSS-680 and PSS-780 are 61-keys keyboards with a Pitch bend wheel and with drum pads. MIDI Thru port available.
