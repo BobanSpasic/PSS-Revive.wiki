@@ -15,11 +15,15 @@ Here I see two interesting things:
 - a bunch of suspicious X-es, described as "does not matter" from Yamaha
 
 To edit the documented parameters, we have a plethora of programs available (I'll try to count them in the order of appearance):
-- PSSED (Atari ST, 1989)
-- PSSEdit (Windows 95/98/ME, 2002)
-- PSS Wave Editor (Multi-platform, 2014)
-- PortaSoundJS (web-based, 2021)
-- Panel for Ctrlr from Martin Tarenskeen (Multi-platform, 2022)
+- PSSED (Blue Whale Software, Atari ST, 1989)
+- PSSDUMP (Graham Galbraith, Atari ST, 1991)
+- Psslib2 (Mike Silverstein, Atari ST, 1994)
+- PSSEdit (Boban Spasic, Windows 95/98/ME, 2002)
+- PSS_EDIT (Charles Copp, Atari ST, 2008)
+- PSS Wave Editor (Laurent Ma, Multi-platform, 2014)
+- PSS-680 (Tony "artaslove", Python/Linux, 2019)
+- PortaSoundJS (Matt Montag, web-based, 2021)
+- Panel for Ctrlr (Martin Tarenskeen, Multi-platform, 2022)
 
 From all the programs above, just the PSSEdit (I am the author of this one too) did try to investigate the "does not matter" parameters.
 Unfortunately, just a couple of months after writing the PSSEdit, I moved to another country and couldn't take my PSS-780 with me, so there was no further development of the PSSEdit, nor some further investigation of the "does not matter" parameters.
