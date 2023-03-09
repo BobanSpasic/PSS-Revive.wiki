@@ -16,6 +16,7 @@ Here I see two interesting things:
 
 To edit the documented parameters, we have a plethora of programs available (I'll try to count them in the order of appearance):
 - PSSED (Blue Whale Software, Atari ST, 1989)
+- VOICEDIT (K.R. Thompson, Atari ST, 1990)
 - PSSDUMP (Graham Galbraith, Atari ST, 1991)
 - Psslib2 (Mike Silverstein, Atari ST, 1994)
 - PSSEdit (Boban Spasic, Windows 95/98/ME, 2002)
