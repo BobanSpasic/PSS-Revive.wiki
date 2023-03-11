@@ -11,7 +11,7 @@
 - PSSEdit (Boban Spasic, Windows 95/98/ME, 2002) - http://members.chello.at/bobby100
 - PSS Wave Editor (Laurent Ma, Multi-platform, 2014) - https://www.facebook.com/PssWaveEditor
 - PSS-680 (Tony "artaslove", Python/Linux, 2019) - https://github.com/artaslove/PSS-680
-- PortaSoundJS (Matt Montag, web-based, 2021) - https://github.com/mmontag/portasound-js
+- PortaSoundJS (Matt Montag, web-based, 2021) - https://github.com/mmontag/portasound-js - https://portasound.pages.dev
 - Panel for Ctrlr (Martin Tarenskeen, Multi-platform, 2022) - http://ctrlr.martintarenskeen.nl
 
 ## SMF Player ##
@@ -21,9 +21,10 @@
 - http://www.nurykabe.com/dump/docs/PSS/ - Owner's Manuals
 - https://elektrotanya.com/yamaha_pss-480.pdf/download.html - Service Manual
 
-# Other #
-- http://templarseries.atspace.com/pss.html - some patches for PSS-x80
-- https://www.alfonsemusic.com/Patches/ - some patches for PSS-x80
+# Patches #
+- http://templarseries.atspace.com/pss.html - some patches for PSS-x80 from Lee Borell
+- https://www.alfonsemusic.com/Patches/ - some patches for PSS-x80 from Alfonse
+- http://www.keriferenc.hu/?Hangt%C3%A1r:PSS_Editor - 100 patches from Kéri Ferenc
 
 # YouTube channels and videos #
 - https://www.youtube.com/@kerifnc - Ferenc Kéri's channel with a lot of music on PSS-780
