@@ -30,3 +30,6 @@
 - https://www.youtube.com/@kerifnc - Ferenc Kéri's channel with a lot of music on PSS-780
 - https://www.youtube.com/watch?v=86lEtq4Qn1Y - Keen On Keys series on Yamaha PSS-480 (detailed review)
 - https://www.youtube.com/watch?v=TGaJrTqsXoo - Alfonse's review of PSS-780
+
+# Other links #
+https://stereoninjamusic.weebly.com/blog/yamaha-pss-580-specifications - detailed review of PSS-580 by Stereo Ninja Music
